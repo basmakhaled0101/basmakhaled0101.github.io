@@ -1,0 +1,9 @@
+BK PORTFOLIO EDITOR
+
+1. Upload the CONTENTS of this folder to the root of your GitHub Pages repository. Do not upload the enclosing basma-portfolio folder as a nested directory.
+2. Open https://YOUR-USERNAME.github.io/editor.html
+3. Edit the text fields and check the live preview.
+4. Select “Download updated homepage”.
+5. Upload the downloaded index.html to the repository root to publish your changes. Keep style.css, script.js, and the assets folder.
+
+The editor saves changes only in the browser where you use it. It does not publish to GitHub automatically. Anyone who knows the editor URL can open it; edits remain local until you manually upload the downloaded homepage.
