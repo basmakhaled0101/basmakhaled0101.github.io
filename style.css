@@ -51,7 +51,7 @@
 
 /* Arabic typography paired with Manrope */
 :lang(ar){
-  font-family:"IBM Plex Sans Arabic",sans-serif;
+  font-family:"Alexandria",sans-serif;
   letter-spacing:0;
 }
 .visual-title:lang(ar){
@@ -62,7 +62,7 @@
   padding-bottom:4px;
 }
 .project-meta h3:lang(ar){
-  font-family:"IBM Plex Sans Arabic",sans-serif;
+  font-family:"Alexandria",sans-serif;
   font-size:16px;
   font-weight:500;
   line-height:1.7;
