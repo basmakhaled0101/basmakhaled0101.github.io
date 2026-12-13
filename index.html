@@ -27,9 +27,7 @@
     <section class="hero" id="home">
       <div class="hero-kicker"><span>VIDEO EDITOR</span><span>BASED IN EGYPT · WORKING WORLDWIDE</span></div>
       <h1><strong>Basma Khaled</strong></h1>
-      <div class="hero-bottom">
-        <a class="round-link" href="#work" aria-label="Explore selected work">↓</a>
-      </div>
+      <div class="hero-bottom"><a class="round-link" href="#work" aria-label="Explore selected work">↓</a></div>
     </section>
 
     <section class="work section" id="work">
@@ -37,30 +35,55 @@
         <div><p class="eyebrow">01 / THE PORTFOLIO</p><h2>Selected work<span class="muted">.</span></h2></div>
         <p class="section-note">A selection of projects across<br>commercial and creative work.</p>
       </div>
+      <div class="category-filters" role="group" aria-label="Filter projects by category">
+        <button class="filter-button active" type="button" data-filter="all">ALL WORK</button>
+        <button class="filter-button" type="button" data-filter="commercial">COMMERCIAL</button>
+        <button class="filter-button" type="button" data-filter="documentary">DOCUMENTARY</button>
+        <button class="filter-button" type="button" data-filter="social">SOCIAL MEDIA</button>
+        <button class="filter-button" type="button" data-filter="events">EVENTS</button>
+        <button class="filter-button" type="button" data-filter="interviews">INTERVIEWS</button>
+        <button class="filter-button" type="button" data-filter="motion">MOTION & AI</button>
+      </div>
       <div class="project-grid">
-        <article class="project project-large">
-          <a class="project-visual visual-one" href="https://drive.google.com/file/d/1nLTBeBJnLOfct8U837vxIk3k2Y9fwtg6/view" target="_blank" rel="noreferrer" aria-label="Watch project one video">
+        <article class="project project-large" data-category="documentary">
+          <a class="project-visual visual-one" href="https://drive.google.com/file/d/1nLTBeBJnLOfct8U837vxIk3k2Y9fwtg6/view" target="_blank" rel="noreferrer" aria-label="Watch مدارس آمنة... أحلام آمنة">
             <span class="visual-label">01 — DOCUMENTARY</span><span class="play">↗</span>
             <span class="visual-title" lang="ar" dir="rtl">مدارس آمنة...<br>أحلام آمنة</span>
           </a>
           <div class="project-meta"><div><h3 lang="ar" dir="rtl">مدارس آمنة... أحلام آمنة</h3><p>Documentary · Editing · Storytelling</p></div><span>2026</span></div>
         </article>
-        <article class="project">
-          <a class="project-visual visual-two" href="#" aria-label="Add link to project two">
-            <span class="visual-label">02 — EDITORIAL</span><span class="play">↗</span>
-            <span class="visual-title">PROJECT<br>TWO</span>
+        <article class="project" data-category="commercial">
+          <a class="project-visual visual-two" href="#" aria-label="Add link to commercial project">
+            <span class="visual-label">02 — COMMERCIAL</span><span class="play">↗</span><span class="visual-title">PROJECT<br>TWO</span>
           </a>
-          <div class="project-meta"><div><h3>Project title</h3><p>Social campaign · Editing</p></div><span>2026</span></div>
+          <div class="project-meta"><div><h3>Project title</h3><p>Advertising · Branded content</p></div><span>2026</span></div>
         </article>
-        <article class="project">
-          <a class="project-visual visual-three" href="#" aria-label="Add link to project three">
-            <span class="visual-label">03 — DOCUMENTARY</span><span class="play">↗</span>
-            <span class="visual-title">PROJECT<br>THREE</span>
+        <article class="project" data-category="social">
+          <a class="project-visual visual-three" href="#" aria-label="Add link to social media project">
+            <span class="visual-label">03 — SOCIAL MEDIA</span><span class="play">↗</span><span class="visual-title">PROJECT<br>THREE</span>
           </a>
-          <div class="project-meta"><div><h3>Project title</h3><p>Documentary · Storytelling</p></div><span>2025</span></div>
+          <div class="project-meta"><div><h3>Project title</h3><p>Reels · Digital content</p></div><span>2025</span></div>
+        </article>
+        <article class="project" data-category="events">
+          <a class="project-visual visual-four" href="#" aria-label="Add link to event project">
+            <span class="visual-label">04 — EVENTS</span><span class="play">↗</span><span class="visual-title">PROJECT<br>FOUR</span>
+          </a>
+          <div class="project-meta"><div><h3>Project title</h3><p>Event coverage · Highlights</p></div><span>2025</span></div>
+        </article>
+        <article class="project" data-category="interviews">
+          <a class="project-visual visual-five" href="#" aria-label="Add link to interview project">
+            <span class="visual-label">05 — INTERVIEWS</span><span class="play">↗</span><span class="visual-title">PROJECT<br>FIVE</span>
+          </a>
+          <div class="project-meta"><div><h3>Project title</h3><p>Interviews · Story-led editing</p></div><span>2025</span></div>
+        </article>
+        <article class="project" data-category="motion">
+          <a class="project-visual visual-six" href="#" aria-label="Add link to motion and AI project">
+            <span class="visual-label">06 — MOTION & AI</span><span class="play">↗</span><span class="visual-title">PROJECT<br>SIX</span>
+          </a>
+          <div class="project-meta"><div><h3>Project title</h3><p>Motion graphics · AI video</p></div><span>2025</span></div>
         </article>
       </div>
-      <p class="edit-note">These are placeholders. Replace them with your own project stills, titles, descriptions and video links.</p>
+      <p class="edit-note">Project cards are placeholders. Replace them with your own stills, titles, descriptions and video links.</p>
     </section>
 
     <section class="about section" id="about">
@@ -80,9 +103,7 @@
       <p class="eyebrow">03 / LET'S MAKE SOMETHING</p>
       <h2>Have a story<br>in mind<span class="muted">?</span></h2>
       <a class="contact-link" href="mailto:your.email@example.com">LET'S TALK <span>↗</span></a>
-      <div class="socials">
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
-      </div>
+      <div class="socials"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div>
     </section>
   </main>
 
