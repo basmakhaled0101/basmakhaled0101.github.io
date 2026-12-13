@@ -112,3 +112,30 @@
   .category-card:hover,.category-card:nth-child(even):hover{padding-left:7px}
   .category-name{font-size:27px}
 }
+
+/* Soft gradient square accents for category tiles */
+.category-card{isolation:isolate;overflow:hidden}
+.category-card::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  right:18px;
+  top:50%;
+  width:76px;
+  height:76px;
+  transform:translateY(-50%) rotate(0deg);
+  opacity:.78;
+  background:linear-gradient(135deg,#b7a18a 0%,#6e7468 100%);
+  transition:transform .35s ease,opacity .35s ease;
+}
+.category-card:nth-child(2)::before{background:linear-gradient(135deg,#c3a98d,#555f56)}
+.category-card:nth-child(3)::before{background:linear-gradient(135deg,#a18b72,#42484a)}
+.category-card:nth-child(4)::before{background:linear-gradient(135deg,#9a7968,#4c5b55)}
+.category-card:nth-child(5)::before{background:linear-gradient(135deg,#a49a91,#55505e)}
+.category-card:nth-child(6)::before{background:linear-gradient(135deg,#a697b7,#515b59)}
+.category-card:hover::before{transform:translateY(-50%) rotate(-7deg) scale(1.06);opacity:1}
+.category-arrow{position:relative;z-index:1;margin-right:28px;color:#f1f0ec}
+@media(max-width:700px){
+  .category-card::before{right:14px;width:66px;height:66px}
+  .category-arrow{margin-right:24px}
+}
