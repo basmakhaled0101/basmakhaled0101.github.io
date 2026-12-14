@@ -257,7 +257,7 @@
 }
 
 
-/* Mobile hero labels: pin the location to the true center */
+/* Mobile hero labels: align the middle label to the viewport center */
 @media (max-width:700px){
   .hero-kicker{
     position:relative;
@@ -265,7 +265,10 @@
     align-items:center;
     justify-content:space-between;
     gap:0;
-    width:100%;
+    width:100vw;
+    margin-left:-6vw;
+    padding:0 6vw;
+    box-sizing:border-box;
   }
   .hero-kicker > span{
     flex:none;
