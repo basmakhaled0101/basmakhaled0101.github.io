@@ -255,3 +255,34 @@
   .category-name{font-size:29px}
   .category-description{font-size:10px}
 }
+
+
+/* Mobile hero labels: left / centered / right */
+@media (max-width:700px){
+  .hero-kicker{
+    display:grid !important;
+    grid-template-columns:1fr 1fr 1fr;
+    align-items:center;
+    gap:0;
+    width:100%;
+  }
+  .hero-kicker > span{
+    flex:none;
+    min-width:0;
+    white-space:nowrap;
+  }
+  .hero-kicker > span:first-child{
+    margin-right:0;
+    text-align:left;
+  }
+  .hero-kicker .hero-location{
+    text-align:center;
+  }
+  .hero-kicker .hero-worldwide{
+    text-align:right;
+  }
+  .hero-kicker .hero-worldwide::before{
+    content:none !important;
+    display:none !important;
+  }
+}
