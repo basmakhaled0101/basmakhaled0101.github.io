@@ -257,28 +257,32 @@
 }
 
 
-/* Mobile hero labels: left / centered / right */
+/* Mobile hero labels: pin the location to the true center */
 @media (max-width:700px){
   .hero-kicker{
-    display:grid !important;
-    grid-template-columns:1fr 1fr 1fr;
+    position:relative;
+    display:flex !important;
     align-items:center;
+    justify-content:space-between;
     gap:0;
     width:100%;
   }
   .hero-kicker > span{
     flex:none;
-    min-width:0;
     white-space:nowrap;
   }
   .hero-kicker > span:first-child{
-    margin-right:0;
+    margin-right:auto;
     text-align:left;
   }
   .hero-kicker .hero-location{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
     text-align:center;
   }
   .hero-kicker .hero-worldwide{
+    margin-left:auto;
     text-align:right;
   }
   .hero-kicker .hero-worldwide::before{
