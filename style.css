@@ -293,3 +293,6 @@
     display:none !important;
   }
 }
+
+/* Keep project thumbnails image-led: hide title overlays */
+.project-visual .visual-title{display:none!important}
